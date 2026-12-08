@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+artifacts/
+.manus/
+.vs/
+*.user
+*.log
+original/
